@@ -45,7 +45,7 @@ const testimonials: Testimonial[] = [
       {testimonials.map((item) => (
         <article class="testimonial-card rounded-3xl border border-secondary/20 bg-secondary/5 p-5 sm:p-7">
           <p class="testimonial-name font-plex text-sm font-bold uppercase tracking-wider text-primary">{item.name}</p>
-          <p class="testimonial-relationship mt-1 text-sm text-secondary">{item.role}</p>
+          <p class="testimonial-relationship mt-0 text-sm text-secondary">{item.role}</p>
           {item.context && <p class="mt-1 text-xs text-secondary">{item.context}</p>}
           <div class="testimonial-copy mt-4 text-base leading-relaxed text-secondary md:text-lg">
             {item.expandable ? (

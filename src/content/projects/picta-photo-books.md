@@ -1,6 +1,6 @@
 ---
 title: "Picta Photo Books"
-description: 'Repositioned a stalled MVP into market whitespace around "guided automation," boosting CSAT from 4.3 to 4.7 and driving record seasonal campaign sales.'
+description: 'Helped an early Photo Book MVP find its footing in the US with mobile-first guided creation. Product satisfaction rose from 4.3 to 4.7; returns fell 33%.'
 image:
   url: /picta-case-study-v2.svg
   alt: An illustrated photo book with a landscape photo on its cover.
@@ -11,76 +11,101 @@ ctaLabel: Read More
 order: 1
 tags:
   - Competitive Research
+  - Voice of Customer
   - Sales Enablement
 ---
 
-| **Field** | **Details** |
-| --- | --- |
-| **Sector** | B2B2C Photo Print Products |
-| **Stage** | Scaleup, post-MVP; product-market fit search |
-| **Market** | US |
-| **Role** | Lead PMM, Photo Books |
-| **Project Period** | Jan–Apr 2026 |
-| **Sides** | Buyers |
-| **Company** | [**Picta.com/us**](https://picta.com/us) |
+<table class="case-facts-table">
+  <tbody>
+    <tr><th scope="row">Company</th><td>Picta, a photo printing app</td></tr>
+    <tr><th scope="row">Role</th><td>Lead PMM, Photo Books; second product marketing hire</td></tr>
+    <tr><th scope="row">Project period</th><td>Feb–May 2026</td></tr>
+    <tr><th scope="row">Market</th><td>US</td></tr>
+    <tr><th scope="row">Business model</th><td>B2C, direct online sales</td></tr>
+    <tr><th scope="row">Team language</th><td>French</td></tr>
+  </tbody>
+</table>
 
-### ⏱️ 30-Second Read
+### At a glance
 
-Picta hit its 1,000-book holiday target, then sales slowed. I built stronger customer and market signals, found a gap between generic automation and demanding design tools, and implemented messaging around guided mobile creation.
+I helped an early Photo Book MVP find its footing. In a market split between full automation and DIY till you die, customer research and competitor analysis pointed us to a middle ground: a mobile-first experience that helps people pick their best photos and start the layout, without losing their story or their touch.
 
-### 01 · Situation
+<p><strong>Key results</strong></p>
+<div class="project-impact-grid">
+  <div class="project-impact-stat"><strong>4.3 → 4.7</strong><span>CSAT</span></div>
+  <div class="project-impact-stat"><strong>−33%</strong><span>Returns</span></div>
+  <div class="project-impact-stat"><strong>40%</strong><span>Early Sean Ellis Score*</span></div>
+  <div class="project-impact-stat"><strong>3–4×</strong><span>Typical daily sales volume during the Mother’s Day campaign</span></div>
+  <div class="project-impact-stat"><strong>1.2 → 2.3</strong><span>Average photo books per order during the Mother’s Day campaign</span></div>
+</div>
+<small class="project-impact-note">*Early share of respondents who said they’d be “Very disappointed” if they could no longer use the product. The sample was small, so more data is needed to confirm this early signal.</small>
+<p class="project-impact-note">The Mother’s Day lift came from a buy-two-get-one offer for multi-recipient gifts, promoted through organic traffic and push before paid ads went live.</p>
 
-Pictarine scaled in the US by fixing retail kiosk UX for retail giant partners like CVS and Walgreens, leveraging their brand equity for same-day pickup.
 
-Photo Books were a new, home-delivery-only offer. After hitting its 1,000-book holiday target, daily sales flatlined. Without ongoing volume, we couldn't rely on sales metrics alone to find product-market fit—requiring a deeper qualitative and market signal strategy.
+### 01 · The situation
 
-### 02 · Mandate
+Picta had grown in the US through print partnerships with CVS and Walgreens, where customers could pick up photo products the same or next day.
 
-I joined as the second PMM to establish the full GTM foundation from scratch. Operating across a 10-person product squad (70%) and the broader marketing team (30% on seasonal campaigns), I owned end-to-end product marketing for Photo Books while navigating competing team priorities.
+Photo Books broke from that model: customers ordered directly from Picta online, with no retail partner printing or fulfilling the order. Delivery could take up to a month—a sharp shift from same- or next-day pickup.
+
+The Photo Book MVP reached its holiday target of 1,000 books, but daily sales slowed after the holidays. With sales too low to tell us what was working, we needed a closer look at customer behaviour and the market.
+
+### 02 · My role
+
+I was brought on as the second product marketing hire with three goals: help structure the broader PMM function, help find product-market fit for Photo Books, and support seasonal campaign insights and strategy.
+
+As a scale-up in Toulouse serving mostly US customers, Picta also needed a bridge between French teams and English-speaking markets. I helped connect the two.
 
 ### 03 · Action
 
-I partnered with User Research and Product Management to drive competitor benchmarking, JTBD interviews, and deep product data analysis—including customer reviews, funnel drop-off, creation time, and session duration. We uncovered a critical insight: as the market rushed toward full automation, users actually resisted pure speed. They wanted relief from photo selection and layout overwhelm, without losing creative control to AI.
+- **Research:** I led market and competitor research. Research supported interviews and customer feedback; Product and Data analyzed usage and drop-offs.
+- **Testing:** I worked with Development and Design on product and landing-page messaging, plus seasonal offers.
+- **Focus:** No major product changes. We focused on how to sell the product as it stood.
 
-### 04 · The Decision
+### 04 · Insight
 
-This allowed us to reposition into market whitespace around “guided automation”—using AI to help pick the best photos and start the layout, without the creator losing their personal touch.
+#### Persona (Customer)
 
-We shifted messaging away from raw speed toward guided mobile creation:
+Buy-flow responses and photo metadata pointed to gift givers and personal keepsakes, especially for couples and new moms. Gift givers converted 3× more than any other group.
+
+#### Product
+
+Unlike low-cost mass-market books or premium keepsakes, Picta offered a mid-market, mobile-first option with GDPR-compliant photo-data handling.
+
+#### Promise
+
+A personal Photo Book keepsake or gift you can make from your phone. Easy to start, sure to finish.
+
+#### Problem
+
+Choosing photos and arranging layouts made it hard to finish. The “5 minutes” promise missed reality: many people started, paused, then came back to buy.
+
+### 05 · Decision
+
+We positioned Photo Books as a mobile-first way to make a personal keepsake or gift: get help picking photos and starting the layout, without losing your personal touch.
+
+We shifted messaging away from raw speed and full automation toward a guided start and creative control:
 
 - *“Done in 5 minutes”* → *“Made to finish, from your phone.”*
 - *“We build it for you”* → *“We start it. You make it yours.”*
 
-Over the three-month sprint, light product refinements were made following customer feedback analysis. However, this work primarily drove positioning and messaging alignment.
+### 06 · What changed
 
-### 05 · Impact
-
-<div class="project-impact-grid">
-  <div class="project-impact-stat"><strong>4.3* → 4.7*</strong><span>Product satisfaction over three months</span></div>
-  <div class="project-impact-stat"><strong>−30%</strong><span>Returns over three months</span></div>
-  <div class="project-impact-stat"><strong>40%</strong><span>Sean Ellis Score*</span></div>
-  <div class="project-impact-stat"><strong>3–4X lift</strong><span>Over typical seasonal daily sales volume</span></div>
-</div>
-
-<small class="project-impact-note">*Note: The original sample size was small and would require additional responses for higher statistical confidence.</small>
-
-### 06 · Before / After
-
-| **When I arrived** | **When I left** |
+| **Objective** | **What changed** |
 | --- | --- |
-| No formal messaging | Segment-based messaging frameworks |
-| No defined segmentation | Two priority buyer segments |
-| Limited customer signals | Product and funnel analysis, plus interviews |
-| Limited market signals | SWOT, PESTEL, and Competitor Value Benchmarking |
-| Broad photo-printing competitor view | Photo Book competitor and whitespace analysis |
-| No structured PMF measurement | Sean Ellis survey and PMF dashboard |
-| Unclear PMM role | Increased cross-functional understanding of the PMM role and key artifacts across 7 GTM stages |
+| **Structure the PMM function** | Clarified PMM’s role with the team and built a shared product story with messaging for priority customer groups. |
+| **Find product-market fit for Photo Books** | Created a shared understanding of product-market fit and how to measure it. Combined customer, product and competitor research to identify priority groups and market gaps. Set up early ways to track customer response. |
+| **Support seasonal campaign strategy** | US buying research surfaced a multi-recipient gifting opportunity. With limited development capacity for a company-wide bundling test, I piloted the offer through Photo Books and created learnings and reusable code for broader e-commerce. |
 
-### 08 · The Limits
+Oh, and one result that doesn’t quite fit in the table: after some long days, the squad ended up with a team flag and a (very) creepy mascot. Not exactly a CV metric, but a welcome morale boost.
 
-Even though we saw early product-market fit signals (such as the Mother's Day campaign achievement), the sample size was too small to prove repeatable, long-term PMF with high statistical confidence. Additionally, while the recommended segments were launched and tested iteratively, full results were cut short when the project paused at the end of April following a company-wide strategic pivot.
+### 07 · Limits and context
 
-### 09 · Key Work Samples
+These were promising early signals, not proof of lasting product-market fit. The project paused in mid-May during a company-wide strategy change, before we could test a narrower customer group, uncover unmet needs and sharpen the product’s value.
 
-- [Photo Book - Sales Enablement for Marketing - Positioning ↗ *(HTML)*](https://cheyproductguy.github.io/sales-enablement/)
-- [Photo Book - Competitive Research & Perceptual Matrix ↗ *(HTML)*](https://cheyproductguy.github.io/competitive-analysis/)
+I identified and scored promising niche segments and created an MVP hypothesis. Lean Product Process fans: the deeper work is a story for another case study.
+
+### 08 · Work samples
+
+- [Photo Book positioning and sales enablement](https://cheyproductguy.github.io/sales-enablement/)
+- [Photo Book competitor research and market map](https://cheyproductguy.github.io/competitive-analysis/)

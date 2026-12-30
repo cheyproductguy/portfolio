@@ -19,7 +19,7 @@ const { Content } = await render(project);
 ---
 
 <Layout title={project.data.title} description={project.data.description}>
-    <div class="container mx-auto space-y-8 pt-18 px-6">
+    <div class="container mx-auto max-w-6xl space-y-8 px-6 pt-18">
         <button
             class="flex gap-2 items-center text-secondary hover:text-primary cursor-pointer pl-2 my-6"
             title="back"
@@ -41,7 +41,7 @@ const { Content } = await render(project);
             <span>Back</span>
         </button>
         <div
-            class="flex justify-between md:items-center pb-4 border-b border-dashed border-secondary gap-4 flex-col md:flex-row"
+            class="flex justify-between md:items-center gap-4 flex-col md:flex-row"
         >
             <div class="space-y-4">
                 <h1 class="heading text-3xl md:text-5xl uppercase">
@@ -66,18 +66,44 @@ const { Content } = await render(project);
 
         {project.data.showHeroImage && project.data.image && (<div class="w-full lg:h-[70vh] aspect-[610/400] overflow-hidden rounded-2xl"><img src={project.data.image.url} alt={project.data.image.alt} class="w-full h-full object-contain" /></div>)}
         <article
-            class="px-3 flex-2 mx-auto border-b border-dashed border-secondary mb-18"
+            class="case-study mx-auto mb-18 max-w-5xl border-b border-dashed border-secondary px-3 pb-12"
         >
             <Content />
         </article>
     </div>
 
     <style is:global>
-.project-impact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:1.25rem 0}
-.project-impact-stat{background:#fff;border:1px solid rgba(0,0,0,.12);border-radius:14px;padding:15px 18px}
-.project-impact-stat strong{display:block;font-family:var(--font-plex,"IBM Plex Mono",monospace);font-size:clamp(1.65rem,3vw,2rem);line-height:1.2;color:#111}
-.project-impact-stat span{display:block;margin-top:.45rem;font:400 .82rem/1.4 var(--font-geist,Arial,sans-serif);color:#535353}
-.project-impact-note{display:block;margin-top:.5rem;font-size:.72rem;line-height:1.4;color:#666}
+        .case-study { color: var(--color-foreground); }
+        .case-study > table { width: 100%; margin: 0 0 2rem; border-collapse: collapse; font-size: .92rem; }
+        .case-study > table th, .case-study > table td { padding: .65rem .8rem; border-bottom: 1px solid color-mix(in srgb, var(--color-secondary) 18%, transparent); text-align: left; vertical-align: top; }
+        .case-study > table th { width: 9.5rem; color: var(--color-secondary); font-weight: 600; }
+        .case-study > table.case-facts-table th { background: var(--color-ice); }
+        .case-study > table thead th { background: color-mix(in srgb, var(--color-ice) 55%, transparent); }
+        .case-study h3 { margin-top: 2.25rem; margin-bottom: .75rem; font-size: clamp(1.2rem, 2vw, 1.55rem); line-height: 1.25; }
+        .case-study h4 { margin: 1.2rem 0 .4rem; font-size: 1rem; font-weight: 700; line-height: 1.35; color: var(--color-foreground); }
+        .case-study p, .case-study li { max-width: 72ch; line-height: 1.7; }
+        .case-scan-summary { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem 1.5rem; margin: 1.25rem 0 2rem; padding: 1.2rem 1.4rem; border-left: 3px solid var(--color-primary); border-radius: 0 .9rem .9rem 0; background: color-mix(in srgb, var(--color-ice) 48%, white); }
+        .case-scan-summary p { display: grid; gap: .2rem; margin: 0; font-size: .92rem; }
+        .case-scan-summary strong { color: var(--color-primary); font-family: var(--font-plex); font-size: .77rem; letter-spacing: .04em; text-transform: uppercase; }
+        .project-impact-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin: 1.25rem 0 0; overflow: hidden; border: 1px dashed color-mix(in srgb, var(--color-alpine) 38%, transparent); border-radius: 1.5rem; background: color-mix(in srgb, var(--color-ice) 42%, white); }
+        .project-impact-stat { grid-column: span 2; min-width: 0; padding: 1.15rem 1.3rem; }
+        .project-impact-stat:nth-child(2), .project-impact-stat:nth-child(3), .project-impact-stat:nth-child(5) { border-left: 1px dashed color-mix(in srgb, var(--color-alpine) 32%, transparent); }
+        .project-impact-stat:nth-child(n + 4) { grid-column: span 3; border-top: 1px dashed color-mix(in srgb, var(--color-alpine) 32%, transparent); }
+        .project-impact-stat strong { display: block; color: var(--color-alpine); font-family: var(--font-plex); font-size: clamp(1.45rem, 2.5vw, 2rem); line-height: 1.15; }
+        .project-impact-stat span { display: block; max-width: 28ch; margin-top: .5rem; color: var(--color-secondary); font-size: .82rem; line-height: 1.45; }
+        .project-impact-note { display: block; margin: .7rem 0 .4rem; border-left: 2px solid var(--color-primary); padding-left: .7rem; color: var(--color-secondary); font-size: .75rem; line-height: 1.5; }
+        .project-impact-note + .project-impact-note { margin-top: .2rem; }
+        @media (max-width: 640px) {
+            .case-study > table { font-size: .82rem; }
+            .case-study > table th, .case-study > table td { padding: .55rem .5rem; }
+            .case-scan-summary { grid-template-columns: 1fr; padding: 1rem; }
+            .project-impact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .project-impact-stat, .project-impact-stat:nth-child(n + 4) { grid-column: span 1; }
+            .project-impact-stat:nth-child(2), .project-impact-stat:nth-child(4) { border-left: 1px dashed color-mix(in srgb, var(--color-alpine) 32%, transparent); }
+            .project-impact-stat:nth-child(3), .project-impact-stat:nth-child(4), .project-impact-stat:nth-child(5) { border-top: 1px dashed color-mix(in srgb, var(--color-alpine) 32%, transparent); }
+            .project-impact-stat:nth-child(3), .project-impact-stat:nth-child(5) { border-left: 0; }
+            .project-impact-stat:last-child { grid-column: 1 / -1; }
+        }
 </style>
     <script is:inline>
         document.getElementById("back-button").addEventListener("click", () => {
