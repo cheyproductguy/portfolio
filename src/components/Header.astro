@@ -2,8 +2,9 @@
 import { SITE } from "@/consts";
 const links = [
     { name: "Home", href: "/" },
-    { name: "About", href: "/about" },
     { name: "Work", href: "/projects" },
+    { name: "About", href: "/about" },
+    { name: "Testimonials", href: "/#Testimonials" },
     { name: "Contact", href: "/contact" },
 ];
 ---
@@ -11,10 +12,10 @@ const links = [
     <div class="container mx-auto max-w-6xl">
         <div class="flex items-center justify-between px-5 py-3 sm:px-6">
             <a href="/" class="font-bold font-plex text-4xl">{SITE.TITLE.toUpperCase().charAt(0)}.</a>
-            <nav aria-label="Main navigation" class="hidden space-x-5 text-secondary md:block">{links.map((link) => <a href={link.href} class="pb-0.5 transition hover:border-b-2 hover:border-dashed hover:border-secondary">{link.name}</a>)}</nav>
+            <nav aria-label="Main navigation" class="hidden space-x-5 text-secondary md:block">{links.map((link) => <a href={link.href} class="transition hover:font-bold hover:text-alpine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-alpine">{link.name}</a>)}</nav>
             <button id="menu-toggle" class="hamburger focus:outline-none flex md:hidden" aria-label="Toggle navigation" aria-controls="menu-mobile" aria-expanded="false"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
         </div>
-        <div id="menu-mobile" class="hidden px-5 pb-5 pt-3 text-secondary md:hidden sm:px-6"><nav aria-label="Mobile navigation" class="flex flex-col gap-4 text-xl">{links.map((link) => <a href={link.href} class="w-fit pb-0.5 hover:border-b-2 hover:border-dashed hover:border-secondary">{link.name}</a>)}</nav></div>
+        <div id="menu-mobile" class="hidden px-5 pb-5 pt-3 text-secondary md:hidden sm:px-6"><nav aria-label="Mobile navigation" class="flex flex-col gap-4 text-xl">{links.map((link) => <a href={link.href} class="w-fit transition hover:font-bold hover:text-alpine focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-alpine">{link.name}</a>)}</nav></div>
     </div>
 </header>
 <style>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Pacific Blue Cross Travel Insurance</title>
+  <desc id="desc">A travel case with a medical cross and a small aircraft against an icy blue field with subtle contour lines.</desc>
+  <rect width="1200" height="800" fill="#DCEBF0"/>
+  <g fill="none" stroke="#356B86" stroke-opacity=".16" stroke-width="2">
+    <path d="M-100 180c170 105 330-110 500 0s300 130 450 15 280-80 450 30"/>
+    <path d="M-110 230c170 105 330-110 500 0s300 130 450 15 280-80 450 30"/>
+    <path d="M-120 280c170 105 330-110 500 0s300 130 450 15 280-80 450 30"/>
+    <path d="M-100 610c170 105 330-110 500 0s300 130 450 15 280-80 450 30"/>
+    <path d="M-110 660c170 105 330-110 500 0s300 130 450 15 280-80 450 30"/>
+  </g>
+  <circle cx="285" cy="205" r="64" fill="#F28500"/>
+  <g transform="translate(0 8)">
+    <path d="M478 258v-52c0-52 42-94 94-94h56c52 0 94 42 94 94v52" fill="none" stroke="#202629" stroke-width="28" stroke-linecap="round"/>
+    <rect x="390" y="245" width="420" height="386" rx="48" fill="#F5F8F8" stroke="#202629" stroke-width="18"/>
+    <path d="M576 335h48v83h83v48h-83v83h-48v-83h-83v-48h83z" fill="#F28500"/>
+    <path d="M430 580h340" stroke="#356B86" stroke-width="12" stroke-linecap="round" opacity=".5"/>
+  </g>
+  <g transform="translate(845 170) rotate(-12)" fill="#356B86">
+    <path d="m12 58 127-48-31 54 53 30-16 18-65-18-48 56-17-7 23-65-44-12z"/>
+  </g>
+  <path d="M890 617h92" stroke="#F28500" stroke-width="14" stroke-linecap="round"/>
+</svg>

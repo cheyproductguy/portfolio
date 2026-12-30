@@ -2,7 +2,7 @@
 title: "Picta Photo Books"
 description: 'Repositioned a stalled MVP into market whitespace around "guided automation," boosting CSAT from 4.3 to 4.7 and driving record seasonal campaign sales.'
 image:
-  url: /picta-case-study.svg
+  url: /picta-case-study-v2.svg
   alt: An illustrated photo book with a landscape photo on its cover.
 showHeroImage: false
 showPageDescription: false
@@ -64,7 +64,7 @@ Over the three-month sprint, light product refinements were made following custo
 
 <small class="project-impact-note">*Note: The original sample size was small and would require additional responses for higher statistical confidence.</small>
 
-### 07 · Before / After
+### 06 · Before / After
 
 | **When I arrived** | **When I left** |
 | --- | --- |

@@ -9,9 +9,11 @@
 
   /* colors */
   --color-primary: #F28500;
-  --color-background: oklch(99.7 0 0); /* #fefefe */
-  --color-foreground: oklch(0 0 0); /* #000000 */
-  --color-secondary: oklch(0.38 0 1); /* #434343*/
+  --color-background: #F5F8F8;
+  --color-foreground: #202629;
+  --color-secondary: #59656B;
+  --color-ice: #DCEBF0;
+  --color-alpine: #356B86;
 }
 
 .heading {

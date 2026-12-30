@@ -8,17 +8,20 @@
                     <article class="about-story-card rounded-3xl border border-secondary/20 p-5 sm:p-7">
                         <p class="font-plex text-sm font-bold uppercase tracking-wider text-primary">01 / At Work</p>
                         <div class="mt-4 space-y-4 pb-12 text-base leading-relaxed text-secondary md:text-lg">
-                            <p>Hello! I’m Cheyenne, a bilingual marketing professional from Vancouver, Canada, now based in beautiful Chamonix. I bring 7+ years of experience across marketing management, consulting and Product Marketing, often in complex or regulated industries.</p>
-                            <p>I'm equal parts strategy and execution. Positioning is my superpower: I make the value of complex, traditionally “unsexy” products hard to ignore. I love turning customer and market insight into compelling campaigns, practical sales enablement and repeatable GTM systems that bring strategy to life.</p>
-                            <p>My experience spans B2C, B2B2C and B2B, with a strong B2C foundation. I especially enjoy working across product, marketing, sales and partner teams. As a native English speaker fluent in French, I help bridge French teams with English-speaking markets.</p>
+                            <p>Hello, I’m Cheyenne: a Vancouverite in Chamonix, native in English and fluent in French (though only funny in one). I’ve spent 7+ years in consulting, marketing management and product marketing across tech, energy and insurance.</p>
+                            <p>Different titles. One common thread: making products matter. I help international B2B/B2C scale-ups find and understand their best-fit customers, own their value and bring it to market. Most recently, I’ve helped French tech companies launch in North America.</p>
+                            <p>My B2C background keeps my marketing human. I shape the story and build the resources that bring it to life across Product, Marketing, Sales and Support. One clear story, effective tools and processes, a little pizzazz*.</p>
+                            <p class="text-sm">*Amount of pizzazz varies by client's corporate culture and audience</p>
                         </div>
                     </article>
                     <article class="about-story-card rounded-3xl border border-secondary/20 p-5 sm:p-7">
                         <p class="font-plex text-sm font-bold uppercase tracking-wider text-primary">02 / Life in France</p>
                         <div class="mt-4 space-y-4 pb-12 text-base leading-relaxed text-secondary md:text-lg">
-                            <p>France has long felt like a second home, shaped by several study, volunteer, and exchange experiences growing up.</p>
-                            <p>In 2025, what was meant to be a short six-month sabbatical working in the Alps changed everything. I felt more alive and challenged here than anywhere else.</p>
-                            <p>So, I followed my intuition, leaving British Columbia's mountains for new summits and career opportunities in France.</p>
+                            <p>In 2025, I quit my full-time marketing management job in Vancouver for a minimum-wage, seasonal job in France. If you’re choking on your coffee, trust me—I can explain.</p>
+                            <p>France and I go way back: I was an au pair, studied for a semester at EM Normandie in Caen, and came back for a few exchanges. I learned most of my French from kids, so the occasional eight-year-old phrase still slips out. It’s the only time I’m funny in French.</p>
+                            <p>Anyway, back to the choking-on-your-coffee part. The plan was a six-month sabbatical in the Alps. But I felt more alive and challenged there than anywhere else. I wanted a more international life, to rediscover myself in a new language, and a real future here.</p>
+                            <p>So, with nothing but confidence, many (many) summits climbed and a mini-UN of international friends made along the way, I decided to try to make it work here.</p>
+                            <p>It hasn’t always been easy, but I regret nothing. And yes, French administration has made me prove I meant it. More than once.</p>
                         </div>
                     </article>
                     <article class="about-story-card rounded-3xl border border-secondary/20 p-5 sm:p-7">
@@ -43,7 +46,7 @@
         <div class="about-detail-section mt-12">
             <h3 class="heading mb-5 text-2xl uppercase text-secondary md:text-3xl">My Skills</h3>
             <div class="mx-auto flex max-w-4xl flex-wrap justify-center gap-4">
-                {['GTM Strategy', 'Campaign Strategy', 'Positioning', 'Customer & Market Research', 'Partner & Channel Marketing', 'Sales Enablement', 'Lifecycle Marketing', 'AI Workflows'].map((skill) => <span class="inline-flex items-center justify-center rounded-4xl px-8 py-4 font-plex font-bold uppercase tracking-[-2%] outline-1 outline-dashed outline-secondary">{skill}</span>)}
+                {['Customer & Market Research', 'GTM Strategy', 'Positioning', 'Campaign Strategy', 'Sales Enablement', 'AI Workflows', 'Partner & Channel Marketing', 'Lifecycle Marketing'].map((skill, index) => <span class:list={['skill-pill inline-flex items-center justify-center rounded-4xl px-8 py-4 font-plex font-bold uppercase tracking-[-2%] outline-1 outline-dashed outline-secondary', index < 6 && 'skill-pill-featured']}>{skill}</span>)}
             </div>
         </div>
 
@@ -96,6 +99,10 @@
         background: var(--color-primary);
         clip-path: polygon(50% 0, 100% 100%, 0 100%);
     }
+    .skill-pill { transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease; }
+    .skill-pill-featured { background-color: color-mix(in srgb, var(--color-ice) 55%, transparent); }
+    .skill-pill:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 5px 12px rgb(32 38 41 / 0.1); }
+    @media (prefers-reduced-motion: reduce) { .skill-pill { transition: none; } .skill-pill:hover { transform: none; } }
 </style>
 
 <script>

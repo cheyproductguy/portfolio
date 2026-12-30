@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Picta Photo Books</title>
+  <desc id="desc">A photo book with a mountain landscape cover against an icy blue field with subtle contour lines.</desc>
+  <rect width="1200" height="800" fill="#DCEBF0"/>
+  <g fill="none" stroke="#356B86" stroke-opacity=".16" stroke-width="2">
+    <path d="M-80 250c180-120 300 120 470 0s290-100 450 20 270 70 440-40"/>
+    <path d="M-100 300c180-120 300 120 470 0s290-100 450 20 270 70 440-40"/>
+    <path d="M-110 350c180-120 300 120 470 0s290-100 450 20 270 70 440-40"/>
+    <path d="M-80 650c180-120 300 120 470 0s290-100 450 20 270 70 440-40"/>
+    <path d="M-100 700c180-120 300 120 470 0s290-100 450 20 270 70 440-40"/>
+  </g>
+  <circle cx="930" cy="180" r="72" fill="#F28500"/>
+  <g transform="rotate(-7 590 410)">
+    <rect x="405" y="130" width="395" height="535" rx="24" fill="#202629"/>
+    <rect x="431" y="156" width="343" height="483" rx="12" fill="#F5F8F8"/>
+    <path d="M431 445 529 345l70 68 84-132 91 164v194H431Z" fill="#356B86"/>
+    <path d="m431 510 104-96 67 54 81-71 91 75v167H431Z" fill="#8FB5C5"/>
+    <path d="M431 576c82-48 141 26 224-3 43-15 80-9 119 6v60H431Z" fill="#F5F8F8"/>
+    <rect x="458" y="182" width="92" height="12" rx="6" fill="#F28500"/>
+    <rect x="458" y="606" width="128" height="9" rx="4.5" fill="#59656B" opacity=".55"/>
+  </g>
+  <path d="M913 607h105" stroke="#F28500" stroke-width="14" stroke-linecap="round"/>
+</svg>

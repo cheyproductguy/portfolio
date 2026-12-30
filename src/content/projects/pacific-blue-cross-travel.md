@@ -2,7 +2,7 @@
 title: Pacific Blue Cross Travel Insurance
 description: Repositioned flagship Emergency Medical insurance, achieving record annual sales, 2x paid social engagement, and a 50% CAC reduction in digital display.
 image:
-  url: /pacific-blue-cross-travel.svg
+  url: /pacific-blue-cross-travel-v2.svg
   alt: Illustration of a travel bag, airplane and medical cross.
 comingSoon: true
 showCta: false

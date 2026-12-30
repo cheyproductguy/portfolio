@@ -1,5 +1,9 @@
 ---
-type Testimonial = { quote: string; name: string; role: string; linkedin: string };
+type Testimonial = { quote: string; name: string; role: string; linkedin: string; context?: string; expandable?: boolean };
+const preview = (text: string) => {
+  const end = text.lastIndexOf(" ", 180);
+  return text.slice(0, end > 0 ? end : 180) + "…";
+};
 const testimonials: Testimonial[] = [
   {
     quote: "I had the pleasure of working with Cheyenne at BC Hydro. If she’s managing a project, you know it will be done to a high caliber. She’s dedicated, and a creative problem solver. Above all, she’s a great person and team player.",
@@ -12,12 +16,20 @@ const testimonials: Testimonial[] = [
     name: "Kevin Yuan",
     role: "Mentor",
     linkedin: "https://www.linkedin.com/in/kevyuan/",
+    expandable: true,
   },
   {
     quote: "Cheyenne is one of the best professionals I've worked with! Not only is she super smart, driven and competent, but she also takes full ownership and accountability for her work.",
     name: "BJ Mayer",
     role: "Former Manager",
     linkedin: "https://ca.linkedin.com/in/bj-mayer-35303237",
+  },
+  {
+    quote: "Cheyenne is a expert in product marketing. Her presentations were always grounded in facts, carefully argued, precise, and nuanced, the kind that move a discussion forward. She combines this rigor with a strong product vision, fed by a deep and constantly updated understanding of the market. She never ran out of ideas, from quick wins to long-term bets, and she made sure we built things the right way, with real care for user privacy and ethics. She is also a great team player. She ran workshops that turned scattered ideas into shared decisions, and she brought documented insight whenever a situation got complex. On top of that, her humor and good energy made every collaboration a pleasure. I would be lucky to work with her again !",
+    name: "Erwan Giry-Fouquet",
+    role: "Worked on the same team",
+    linkedin: "https://www.linkedin.com/in/erwan-giry-fouquet/?locale=en",
+    expandable: true,
   },
 ];
 ---
@@ -34,11 +46,19 @@ const testimonials: Testimonial[] = [
         <article class="testimonial-card rounded-3xl border border-secondary/20 bg-secondary/5 p-5 sm:p-7">
           <p class="testimonial-name font-plex text-sm font-bold uppercase tracking-wider text-primary">{item.name}</p>
           <p class="testimonial-relationship mt-1 text-sm text-secondary">{item.role}</p>
-          <div class="testimonial-copy mt-4 space-y-4 pb-16 text-base leading-relaxed text-secondary md:text-lg">
-            <blockquote class="testimonial-quote">
-              <span class="testimonial-quote-mark" aria-hidden="true">“</span>
-              <span>{item.quote}</span>
-            </blockquote>
+          {item.context && <p class="mt-1 text-xs text-secondary">{item.context}</p>}
+          <div class="testimonial-copy mt-4 text-base leading-relaxed text-secondary md:text-lg">
+            {item.expandable ? (
+              <details class="testimonial-details">
+                <summary aria-label={`Expand ${item.name}'s testimonial`}>
+                  <span class="testimonial-preview">{preview(item.quote)} </span><span class="testimonial-open-label">See More</span>
+                </summary>
+                <blockquote class="testimonial-full">{item.quote}</blockquote>
+                <button class="testimonial-close" type="button">See Less</button>
+              </details>
+            ) : (
+              <blockquote class="testimonial-quote">{item.quote}</blockquote>
+            )}
           </div>
           <a class="testimonial-linkedin" href={item.linkedin} target="_blank" rel="noopener noreferrer" aria-label={item.name + " on LinkedIn"} title={item.name + " on LinkedIn"}>
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -56,30 +76,28 @@ const testimonials: Testimonial[] = [
 </section>
 
 <style>
-  .testimonial-panel { position: relative; min-width: 0; max-width: 56rem; margin-inline: auto; }
+  .testimonial-panel { position: relative; min-width: 0; }
   .testimonial-rail {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
     min-width: 0;
-    overflow: hidden;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
+    overflow: visible;
   }
   .testimonial-card {
-    position: relative;
-    display: grid;
-    grid-template-columns: max-content auto minmax(0, 1fr);
-    grid-template-rows: auto auto 1fr;
-    grid-template-areas: "name linkedin ." "relationship relationship relationship" "quote quote quote";
-    column-gap: .5rem;
-    flex: 0 0 100%;
+    display: flex;
+    flex-direction: column;
     max-width: none;
     min-width: 0;
     margin: 0;
-    scroll-snap-align: start;
+    border: 1px solid color-mix(in srgb, var(--color-alpine) 18%, transparent);
+    background: rgb(255 255 255 / .8);
+    color: var(--color-secondary);
   }
-  .testimonial-name { grid-area: name; min-width: 0; margin: 0; }
-  .testimonial-relationship { grid-area: relationship; margin-bottom: 0; }
-  .testimonial-copy { grid-area: quote; min-width: 0; }
+  .testimonial-name { min-width: 0; margin: 0; color: var(--color-foreground); }
+  .testimonial-relationship { margin-bottom: 0; }
+  .testimonial-copy { min-width: 0; flex: 1; padding-bottom: 1.5rem; }
+  .testimonial-copy, .testimonial-copy blockquote, .testimonial-preview { color: var(--color-foreground) !important; }
   .testimonial-quote {
     display: flex;
     align-items: flex-start;
@@ -89,6 +107,15 @@ const testimonials: Testimonial[] = [
     border: 0 !important;
     font-style: normal;
   }
+  .testimonial-details summary { cursor: pointer; list-style: none; }
+  .testimonial-details summary::-webkit-details-marker { display: none; }
+  .testimonial-preview { display: inline; }
+  .testimonial-open-label, .testimonial-close { display: inline; color: inherit; font: inherit; font-weight: inherit; text-decoration: underline; text-underline-offset: .2em; }
+  .testimonial-details[open] summary { display: none; }
+  .testimonial-full { display: none; }
+  .testimonial-full { margin-top: .75rem; padding: 0; border: 0 !important; font-style: normal; }
+  .testimonial-details[open] .testimonial-full { display: block; }
+  .testimonial-close { display: block; margin-top: .7rem; border: 0; background: transparent; padding: 0; cursor: pointer; }
   .testimonial-quote-mark {
     flex: 0 0 auto;
     margin-top: .15rem;
@@ -98,43 +125,34 @@ const testimonials: Testimonial[] = [
     line-height: .7;
   }
   .testimonial-linkedin {
-    grid-area: linkedin;
     display: inline-flex;
     width: 1.5rem;
     height: 1.5rem;
     align-items: center;
     justify-content: center;
-    align-self: start;
-    justify-self: start;
+    align-self: flex-end;
     color: var(--color-secondary);
   }
   .testimonial-linkedin svg { width: 1.2rem; height: 1.2rem; fill: currentColor; }
-  .testimonial-linkedin:hover { color: var(--color-foreground); }
+  .testimonial-linkedin:hover { color: var(--color-alpine); }
   .testimonial-linkedin:focus-visible { outline: 2px solid var(--color-secondary); outline-offset: 3px; }
-  .testimonial-pagination {
-    position: absolute;
-    right: 1.5rem;
-    bottom: 1.2rem;
-    display: inline-flex;
-    align-items: center;
-    gap: .5rem;
-    border: 0;
-    background: transparent;
-    padding: .25rem;
-    color: var(--color-secondary);
-    font-family: var(--font-plex);
-    font-size: .875rem;
-    transition: color 160ms ease;
-  }
-  .testimonial-pagination:hover { color: var(--color-foreground); }
-  .testimonial-pagination:focus-visible { outline: 2px solid var(--color-secondary); outline-offset: 3px; }
-  .testimonial-rail::-webkit-scrollbar { display: none; }
-  .testimonial-rail { scrollbar-width: none; }
-  @media (prefers-reduced-motion: reduce) {
-    .testimonial-rail { scroll-behavior: auto; }
-    .testimonial-pagination { transition: none; }
+  .testimonial-pagination { display: none; }
+  @media (max-width: 767px) {
+    .testimonial-rail { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>(".testimonial-close").forEach((button) => {
+    button.addEventListener("click", () => {
+      const details = button.closest("details");
+      if (details) {
+        details.open = false;
+        details.querySelector("summary")?.focus();
+      }
+    });
+  });
+</script>
 
 <script>
   const testimonialRail = document.querySelector<HTMLElement>("#testimonial-rail");
