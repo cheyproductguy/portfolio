@@ -28,7 +28,7 @@ tags:
 
 ### At a glance
 
-I helped an early Photo Book MVP find its footing. In a market split between full automation and DIY till you die, customer research and competitor analysis pointed us to a middle ground: a mobile-first experience that helps people pick their best photos and start the layout, without losing their story or their touch.
+I helped an early Photo Book MVP find its footing. In a market split between full automation and DIY-till-you-die, customer research and competitor analysis pointed us to a middle ground: a mobile-first experience with **fewer decisions**, built to get people to a **finished book** without losing their story or personal touch.
 
 <p><strong>Key results</strong></p>
 <div class="project-impact-grid">
