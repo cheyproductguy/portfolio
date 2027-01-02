@@ -58,9 +58,9 @@ As a scale-up in Toulouse serving mostly US customers, Picta also needed a bridg
 
 ### 03 · Action
 
-- **Research:** I led market and competitor research. Research supported interviews and customer feedback; Product and Data analyzed usage and drop-offs.
+- **Research:** I led market and competitor research. Research supported interviews and customer feedback; Product and Data analyzed usage and drop-offs. I worked with Marketing to see what ads were working.
 - **Testing:** I worked with Development and Design on product and landing-page messaging, plus seasonal offers.
-- **Focus:** No major product changes. We focused on how to sell the product as it stood.
+- **Focus:** No major product changes. We focused on how to sell the product as it was (for now).
 
 ### 04 · Insight
 
