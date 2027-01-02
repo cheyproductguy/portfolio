@@ -107,7 +107,7 @@ I identified and scored promising niche segments and created an MVP hypothesis. 
 
 ### 08 · Work samples
 
-**[Picta vs. Shutterfly battlecard](./picta-vs-shutterfly-battlecard.html)**  
+<u><strong><a href="./picta-vs-shutterfly-battlecard.html">Picta vs. Shutterfly battlecard</a></strong></u>  
 Turn Picta’s core differentiators into practical responses for a hypothetical sales team.
 
 **Competitive analysis & positioning — coming soon**  
